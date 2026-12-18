@@ -1,0 +1,28 @@
+<resources>
+    <string name="app_name">Boss Dashboard</string>
+    <string name="brand_title">BOSS DASHBOARD</string>
+    <string name="business_overview">Обзор бизнеса</string>
+    <string name="home">Главная</string>
+    <string name="stock">Склад</string>
+    <string name="sales">Продажи</string>
+    <string name="reports">Отчёты</string>
+    <string name="today">Сегодня</string>
+    <string name="week">Неделя</string>
+    <string name="month">Месяц</string>
+    <string name="key_indicators">КЛЮЧЕВЫЕ ПОКАЗАТЕЛИ</string>
+    <string name="revenue">Выручка</string>
+    <string name="expenses">Расходы</string>
+    <string name="gross_profit">Валовая прибыль</string>
+    <string name="orders">Заказы</string>
+    <string name="business_alerts">Важные события</string>
+    <string name="low_stock">Мало товара</string>
+    <string name="low_stock_detail">12 товаров требуют внимания</string>
+    <string name="overdue_payments">Просроченные платежи</string>
+    <string name="overdue_detail">Задолженности 8 клиентов</string>
+    <string name="stock_review">Проверка склада</string>
+    <string name="stock_review_detail">Нужно проверить 3 движения</string>
+    <string name="recent_activity">Последние операции</string>
+    <string name="no_transactions">Операций пока нет</string>
+    <string name="add_products_hint">Добавьте товары и зарегистрируйте первую продажу, чтобы увидеть аналитику.</string>
+    <string name="demo_disclaimer">Показатели демонстрационные. Реальные KPI появятся после внесения данных.</string>
+</resources>

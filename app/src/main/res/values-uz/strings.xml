@@ -1,0 +1,28 @@
+<resources>
+    <string name="app_name">Boss Dashboard</string>
+    <string name="brand_title">BOSS DASHBOARD</string>
+    <string name="business_overview">Biznes ko‘rsatkichi</string>
+    <string name="home">Bosh sahifa</string>
+    <string name="stock">Ombor</string>
+    <string name="sales">Savdo</string>
+    <string name="reports">Hisobotlar</string>
+    <string name="today">Bugun</string>
+    <string name="week">Hafta</string>
+    <string name="month">Oy</string>
+    <string name="key_indicators">ASOSIY KO‘RSATKICHLAR</string>
+    <string name="revenue">Tushum</string>
+    <string name="expenses">Xarajatlar</string>
+    <string name="gross_profit">Yalpi foyda</string>
+    <string name="orders">Buyurtmalar</string>
+    <string name="business_alerts">Muhim ogohlantirishlar</string>
+    <string name="low_stock">Tovar qoldig‘i kam</string>
+    <string name="low_stock_detail">12 ta mahsulot e’tibor talab qiladi</string>
+    <string name="overdue_payments">Muddati o‘tgan to‘lovlar</string>
+    <string name="overdue_detail">8 ta mijoz qarzdorligi</string>
+    <string name="stock_review">Omborni tekshirish</string>
+    <string name="stock_review_detail">3 ta harakatni tekshirish kerak</string>
+    <string name="recent_activity">So‘nggi amaliyotlar</string>
+    <string name="no_transactions">Hozircha amaliyotlar yo‘q</string>
+    <string name="add_products_hint">Tovar qo‘shing va tahlilni ko‘rish uchun birinchi savdoni kiriting.</string>
+    <string name="demo_disclaimer">Ko‘rsatkichlar namuna uchun. Haqiqiy KPI ma’lumotlar kiritilgach hisoblanadi.</string>
+</resources>
